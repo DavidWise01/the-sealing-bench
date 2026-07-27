@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 3
 slug  : the-sealing-bench
 seal  : fb9d0518576fb8f73a45ffd1707b10687134cbe7db0850125e74578a836981f4
-prev  : 27127a194f9d4ae9e8c04d0c36d0360457983dbf01de12db91e867856c61f827
-link  : 04f34ef0b519eaa4d999932b6c826f31bceb7eb2a7120e0d24b3bf21b9b57fd5
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+prev  : 9ae1b2c5c499b8414925465d49f73d020195dc904a6fac0c83edc8f862d46440
+link  : dd222a2050a00d02a644440605ffc5140c6d8dbdceb79c54c833e4345fdf0b0e
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
